@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+ul {
+    @apply w-full flex flex-col gap-3;
+}
+li {
+    @apply flex justify-center;
+}
+li > a {
+    @apply w-full block text-left text-neutral-100 pl-10 py-2 rounded text-xl ease-linear duration-100;
+    
+    /* width: 200px; */
+}
+
+li > a:hover {
+    @apply bg-neutral-200 text-neutral-900;
+    
+}
+
+li > a:active {
+    @apply bg-neutral-200 text-neutral-900;
+    font-family: "Chivo Bold";
+}
